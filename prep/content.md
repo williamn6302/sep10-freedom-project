@@ -53,5 +53,12 @@ Topic: **X**
   * [image text](image URL)
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+* Robot that can actually play instruments fluidly
+  * Allow for 1 man bands
+
+* A guitar that can change its pickups on the fly
+   * True tone flexibility
+   * swiss army knife
+ 
+* A self tuning instrument
+  * saves time and is always in tune 

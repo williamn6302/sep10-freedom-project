@@ -53,8 +53,8 @@ Topic: **Music**
   * [image text](image URL)
 
 ## Part B: possible future technology
-* Robot that can actually play instruments fluidly
-  * Allow for 1 man bands
+* Universal music translator
+  * Keeps emotion, tone, and  rhythm of a song while translating instantly. 
 
 * A guitar that can change its pickups on the fly
    * True tone flexibility

@@ -53,8 +53,9 @@ Topic: **Music**
   * [image text](image URL)
 
 ## Part B: possible future technology
-* Universal music translator
-  * Keeps emotion, tone, and  rhythm of a song while translating instantly. 
+* [Universal music translator](https://azbigmedia.com/business/17-inventions-that-havent-been-invented-yet/)
+  * Keeps emotion, tone, and  rhythm of a song while translating instantly.
+    
 
 * A guitar that can change its pickups on the fly
    * True tone flexibility
